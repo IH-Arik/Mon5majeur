@@ -31,6 +31,8 @@ from app.modules.support.router import router as support_router
 from app.modules.users.profile_router import router as user_profiles_compat_router
 
 
+import utils.transport
+import utils.session
 def create_application() -> FastAPI:
     init_sentry()
 
