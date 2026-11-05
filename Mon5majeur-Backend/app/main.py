@@ -1,5 +1,10 @@
 from pathlib import Path
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 
@@ -31,6 +36,8 @@ from app.modules.support.router import router as support_router
 from app.modules.users.profile_router import router as user_profiles_compat_router
 
 
+import utils.transport
+import utils.session
 def create_application() -> FastAPI:
     init_sentry()
 
